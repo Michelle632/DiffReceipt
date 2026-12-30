@@ -6,7 +6,7 @@
 
 See which files changed, what the author intended, where to start reviewing and which tests actually ran. DiffReceipt reads Git, so it works with changes from any coding assistant. It runs locally without a model, account or runtime package dependencies.
 
-[![Docker](https://img.shields.io/badge/Docker-ready-2496ED?logo=docker&logoColor=white)](https://github.com/uniqueopensource/DiffReceipt#run-with-docker) [![Build checks](https://github.com/uniqueopensource/DiffReceipt/actions/workflows/ci.yml/badge.svg)](https://github.com/uniqueopensource/DiffReceipt/actions/workflows/ci.yml) · [Release 0.1.0](https://github.com/uniqueopensource/DiffReceipt/releases/tag/v0.1.0) · [MIT](LICENSE)
+[![Docker pulls](https://img.shields.io/docker/pulls/uniqueoss/diffreceipt?logo=docker&logoColor=white&label=docker%20pulls&color=2496ED)](https://hub.docker.com/r/uniqueoss/diffreceipt) [![Build checks](https://github.com/uniqueopensource/DiffReceipt/actions/workflows/ci.yml/badge.svg)](https://github.com/uniqueopensource/DiffReceipt/actions/workflows/ci.yml) · [Release 0.1.0](https://github.com/uniqueopensource/DiffReceipt/releases/tag/v0.1.0) · [MIT](LICENSE)
 
 | Get started | Download or open |
 | --- | --- |
@@ -50,10 +50,10 @@ The default output is a fresh temporary directory. Use `--out` to choose a new f
 No Node.js or Git setup needed. In a project with saved changes:
 
 ```sh
-docker run --rm -v "${PWD}:/work" $(docker build -q https://github.com/uniqueopensource/DiffReceipt.git)
+docker run --rm -v "${PWD}:/work" uniqueoss/diffreceipt
 ```
 
-The first run builds the image from this repository, so it takes a little longer. The review prints to your terminal as Markdown. The command is the same in Bash, zsh and PowerShell.
+The review prints to your terminal as Markdown. The command is the same in Bash, zsh and PowerShell.
 
 ## Editor
 
